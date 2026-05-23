@@ -1,0 +1,114 @@
+/* 
+*   Autor Vitaliy Tserkovnyuk Velichko
+*   Tarea DWEC06 Programación AJAX en Javascript
+*/
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    flex-direction: column;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(139, 192, 192);
+}
+
+#pagina {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.btn {
+    border-radius: 5px;
+}
+
+.cuerpoLocalizacion {
+    display: flex;
+    width: 100%;
+}
+
+.cuerpoLocalizacion div{
+    display: flex;
+    width: 30%;
+    flex-direction: column;
+    margin: 20px;
+}
+
+#localizacion, #btnBuscarLocalizacion {
+    height: 50px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.ciudadElegida {
+    padding: 10px;
+    margin-bottom: 5px;
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    list-style: none; /* Quita el punto de la lista */
+    cursor: pointer;  /* Hace que salga la "manita" del ratón */
+    transition: background 0.2s;
+}
+
+.ciudadElegida:hover {
+    background-color: #e2e6ea;
+}
+
+.ciudadElegida.seleccionado {
+    background-color: #007bff;
+    color: white;
+    border-color: #0056b3;
+}
+
+#listaLocalizaciones img{
+    max-height: 50px;
+    max-width: 50px;
+}
+
+.cuerpoBotonesConsulta {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+}
+
+.cuerpoBotonesConsulta button{
+    border-radius: 5px;
+    margin: 10px;
+}
+
+table {
+    display: table;
+    border-collapse: separate;
+    box-sizing: border-box;
+    text-indent: initial;
+    unicode-bidi: isolate;
+    border-spacing: 2px;
+    border-color: gray;
+    width: 100%;
+}
+thead {
+    display: table-header-group;
+    vertical-align: middle;
+    unicode-bidi: isolate;
+    border-color: inherit;
+    background-color: rgba(49, 171, 232, 0.1);
+}
+tbody {
+    display: table-row-group;
+    vertical-align: middle;
+    unicode-bidi: isolate;
+    border-color: inherit;
+    background-color: rgba(30, 110, 150, 0.1);
+}
+#tablaParaIntroducirInformacion, #tablaParaIntroducirPrevision {
+    display: none;
+}
